@@ -1,0 +1,24 @@
+
+.buttonGroup {
+  display: flex;
+  gap: 6px;
+  margin-left: 10px;
+}
+
+.editButton {
+  background: #6b7280;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.deleteButton {
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
